@@ -1,0 +1,7 @@
+{
+  "name": "Copy of VHV Activity Tracker - อสม. สมาร์ทแทร็ก",
+  "description": "ระบบติดตามและประเมินผลการเข้าร่วมกิจกรรมของอาสาสมัครสาธารณสุขประจำหมู่บ้าน (อสม.) พร้อมระบบสรุปผลด้วย AI",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
